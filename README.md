@@ -45,23 +45,20 @@ I’m **Wissal Raissi**, a Software Engineering student at **Shandong University
 
 ## ◈ GitHub activity
 
-<div align="center">
-
-<a href="https://github.com/arsis123">
-  <img src="https://github-readme-stats.vercel.app/api?username=arsis123&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1324&title_color=7DD3FC&icon_color=A78BFA&text_color=CBD5E1&include_all_commits=true" width="49%" alt="Wissal's GitHub statistics">
-</a>
-<a href="https://github.com/arsis123?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsis123&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1324&title_color=7DD3FC&text_color=CBD5E1" width="42%" alt="Most-used languages in Wissal's public repositories">
-</a>
-
-<a href="https://github.com/arsis123">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arsis123&bg_color=0D1324&color=7DD3FC&line=A78BFA&point=22D3EE&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
-</a>
-
-[![Followers](https://img.shields.io/github/followers/arsis123?style=flat-square&color=7C3AED&label=Followers&logo=github)](https://github.com/arsis123?tab=followers)
-[![Flower Shop stars](https://img.shields.io/github/stars/arsis123/flower-shop-fullstack?style=flat-square&color=06B6D4&label=Flower%20Shop%20stars&logo=github)](https://github.com/arsis123/flower-shop-fullstack)
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="48%">
+      <strong>Portfolio activity</strong><br><br>
+      <a href="https://github.com/arsis123?tab=followers"><img src="https://img.shields.io/github/followers/arsis123?style=for-the-badge&color=7C3AED&label=Followers&logo=github" alt="Live GitHub follower count"></a><br><br>
+      <a href="https://github.com/arsis123/flower-shop-fullstack"><img src="https://img.shields.io/github/stars/arsis123/flower-shop-fullstack?style=for-the-badge&color=06B6D4&label=Flower%20Shop%20stars&logo=github" alt="Live Flower Shop stars"></a><br><br>
+      <a href="https://github.com/arsis123#js-contribution-activity-description"><strong>View live contribution graph ↗</strong></a><br>
+      <sub>See the contribution calendar below.</sub>
+    </td>
+    <td align="center" width="52%">
+      <a href="https://github.com/arsis123?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsis123&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1324&title_color=7DD3FC&text_color=CBD5E1" width="100%" alt="Most-used languages in Wissal's public repositories"></a>
+    </td>
+  </tr>
+</table>
 
 ## ↗ Let's connect
 
